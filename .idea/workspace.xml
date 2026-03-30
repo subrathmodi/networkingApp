@@ -5,16 +5,15 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="cbed71b9-8695-4277-a22b-6ace88340be5" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/connections-service/src/main/java/com/subrath/networkingApp/connections_service/controller/ConnectionsController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/connections-service/src/main/java/com/subrath/networkingApp/connections_service/entity/Person.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/connections-service/src/main/java/com/subrath/networkingApp/connections_service/repositoy/PersonRepository.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/connections-service/src/main/java/com/subrath/networkingApp/connections_service/service/ConnectionsService.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/compiler.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/compiler.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/encodings.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/encodings.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/posts-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/posts-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/posts-service/src/main/java/com/subrath/networkingApp/posts_service/controller/PostsController.java" beforeDir="false" afterPath="$PROJECT_DIR$/posts-service/src/main/java/com/subrath/networkingApp/posts_service/controller/PostsController.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/posts-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/posts-service/src/main/resources/application.properties" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user-service/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/user-service/src/main/resources/application.properties" beforeDir="false" afterPath="$PROJECT_DIR$/user-service/src/main/resources/application.properties" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/api-gateway/src/main/resources/application.yml" beforeDir="false" afterPath="$PROJECT_DIR$/api-gateway/src/main/resources/application.yml" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -60,6 +59,7 @@
   "keyToString": {
     "ASKED_SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Maven.api-gateway [install].executor": "Run",
+    "Maven.connections-service [install].executor": "Run",
     "Maven.discovery-server [install].executor": "Run",
     "Maven.posts-service [install].executor": "Run",
     "Maven.user-service [install].executor": "Run",
@@ -71,13 +71,14 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "Spring Boot.ApiGatewayApplication.executor": "Run",
+    "Spring Boot.ConnectionsServiceApplication.executor": "Run",
     "Spring Boot.DiscoveryServerApplication.executor": "Run",
     "Spring Boot.PostsServiceApplication.executor": "Run",
     "Spring Boot.UserServiceApplication.executor": "Run",
     "git-widget-placeholder": "main",
     "ignore.virus.scanning.warn.message": "true",
     "kotlin-language-version-configured": "true",
-    "last_opened_file_path": "C:/Users/BIT/networkingApp/api-gateway",
+    "last_opened_file_path": "C:/Users/BIT/networkingApp/connections-service",
     "node.js.detected.package.eslint": "true",
     "node.js.detected.package.tslint": "true",
     "node.js.selected.package.eslint": "(autodetect)",
@@ -105,10 +106,17 @@
       </set>
     </option>
   </component>
-  <component name="RunManager" selected="Spring Boot.ApiGatewayApplication">
+  <component name="RunManager" selected="Spring Boot.ConnectionsServiceApplication">
     <configuration name="ApiGatewayApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
       <module name="api-gateway" />
       <option name="SPRING_BOOT_MAIN_CLASS" value="com.subrath.networkingApp.api_gateway.ApiGatewayApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="ConnectionsServiceApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="connections-service" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.subrath.networkingApp.connections_service.ConnectionsServiceApplication" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
@@ -158,7 +166,7 @@
       <workItem from="1773861504576" duration="2624000" />
       <workItem from="1774185818018" duration="12143000" />
       <workItem from="1774361647097" duration="5835000" />
-      <workItem from="1774782533958" duration="8981000" />
+      <workItem from="1774782533958" duration="14190000" />
     </task>
     <servers />
   </component>
